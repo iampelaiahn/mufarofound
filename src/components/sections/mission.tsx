@@ -1,9 +1,9 @@
-import { summarizeMission } from '@/ai/flows/summarize-mission';
+
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Globe } from 'lucide-react';
 
-export default async function MissionSection() {
-    const { missionSummary } = await summarizeMission({});
+export default function MissionSection() {
+    const missionSummary = "To accelerate the uptake of young people's Mental Health and SRH Services in Zimbabwe and beyond, ensuring every young person has access to essential health support.";
 
     return (
         <section id="mission" className="py-16 sm:py-24 bg-background">

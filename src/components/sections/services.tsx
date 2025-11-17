@@ -1,4 +1,4 @@
-import { summarizeServices } from '@/ai/flows/summarize-services';
+
 import { services, type Service } from '@/lib/data';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 
@@ -15,8 +15,8 @@ const ServiceCard = ({ service }: { service: Service }) => (
   </div>
 );
 
-export default async function ServicesSection() {
-    const { summary } = await summarizeServices();
+export default function ServicesSection() {
+    const summary = "We empower youth through advocacy, health education, psychosocial support, and edutainment, focusing on SRH, mental health, and menstrual health management.";
 
     return (
         <section id="services" className="bg-secondary/10 py-16 sm:py-24">
